@@ -23,7 +23,7 @@ I've led data engineering and analytics teams in regulated environments, and I w
 ### Recent activity
 
 <!-- profile:activity:start -->
-- 🔨 Pushed **1 commit** to [ghostinthedata-info/retrospectives](https://github.com/ghostinthedata-info/retrospectives) <sub>· personal · 26 Nov</sub>
+_No activity in the last 30 days._
 <!-- profile:activity:end -->
 
 ### Latest writing
