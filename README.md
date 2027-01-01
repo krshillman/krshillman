@@ -23,7 +23,7 @@ I've led data engineering and analytics teams in regulated environments, and I w
 ### Recent activity
 
 <!-- profile:activity:start -->
-_No activity in the last 30 days._
+- 🔒 **173 private contributions** <sub>· personal · last 30 days</sub>
 <!-- profile:activity:end -->
 
 ### Latest writing
