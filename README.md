@@ -23,17 +23,17 @@ I've led data engineering and analytics teams in regulated environments, and I w
 ### Recent activity
 
 <!-- profile:activity:start -->
-- 🔒 **173 private contributions** <sub>· personal · last 30 days</sub>
+- 🔒 **200 private contributions** <sub>· personal · last 30 days</sub>
 <!-- profile:activity:end -->
 
 ### Latest writing
 
 <!-- profile:blog:start -->
+- [Are Ghosts Real, or Just Bad Data?](https://ghostinthedata.info/posts/2027/2027-01-02-are-ghosts-real/) <sub>· 2 Jan 2027</sub>
 - [Your Agent Is Handing In Tails: Goodhart's Law and Green Tests](https://ghostinthedata.info/posts/2026/2026-12-23-handing-in-tails/) <sub>· 23 Dec 2026</sub>
 - [If AI Does the Junior Work, Where Do Seniors Come From?](https://ghostinthedata.info/posts/2026/2026-12-12-junior-pipeline-problem/) <sub>· 12 Dec 2026</sub>
 - [Deltas Aren't CDC](https://ghostinthedata.info/posts/2026/2026-12-04-deltas-arent-cdc/) <sub>· 4 Dec 2026</sub>
 - [The Same Retro Gets the Same Answers](https://ghostinthedata.info/posts/2026/2026-11-29-same-retro-same-answers/) <sub>· 29 Nov 2026</sub>
-- [One Pipeline, Three Clocks: What Each Extra Hour Buys](https://ghostinthedata.info/posts/2026/2026-11-27-one-pipeline-three-clocks/) <sub>· 27 Nov 2026</sub>
 <!-- profile:blog:end -->
 
 ### Tools I work with
